@@ -64,7 +64,7 @@
           "  sudo        try it"
         ],
         skills: ["backend:   go, python", "frontend:  react, next.js, vite", "systems:   linux   # uptime: 5+ years"],
-        contact: ["telegram   https://t.me/ylkhn", "github     https://github.com/ylkhn1", "email      yelkhan@ylkhn.com", "email      yelkhan.amangeldy@gmail.com"],
+        contact: ["telegram   https://t.me/ylkhn", "github     https://github.com/ylkhn1", "email      yelkhan@ylkhn.com"],
         sudoHire: [
           "[sudo] password for visitor: ••••••••",
           "Access granted. Provisioning yelkhan for your team…",
@@ -138,7 +138,7 @@
           "  sudo        попробуйте"
         ],
         skills: ["бэкенд:    go, python", "фронтенд:  react, next.js, vite", "системы:   linux   # uptime: 5+ лет"],
-        contact: ["telegram   https://t.me/ylkhn", "github     https://github.com/ylkhn1", "email      yelkhan@ylkhn.com", "email      yelkhan.amangeldy@gmail.com"],
+        contact: ["telegram   https://t.me/ylkhn", "github     https://github.com/ylkhn1", "email      yelkhan@ylkhn.com"],
         sudoHire: [
           "[sudo] пароль для visitor: ••••••••",
           "Доступ разрешён. Подключаю yelkhan к вашей команде…",
