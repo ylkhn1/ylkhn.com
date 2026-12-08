@@ -35,7 +35,7 @@
   function neofetch(t) {
     var lines = ["yelkhan@ylkhn.com", "-----------------"];
     for (var i = 0; i < t.neofetch.length; i++) lines.push(pad(t.neofetch[i][0]) + t.neofetch[i][1]);
-    lines.push(pad("Telegram") + "https://t.me/ylkhn", pad("GitHub") + "https://github.com/ylkhn1", pad("Email") + "yelkhan.amangeldy@gmail.com");
+    lines.push(pad("Telegram") + "https://t.me/ylkhn", pad("GitHub") + "https://github.com/ylkhn1", pad("Email") + "yelkhan@ylkhn.com", pad("Email") + "yelkhan.amangeldy@gmail.com");
     return lines;
   }
   var PROJECTS = [["FC Tiger", "https://tigerkids.kz", "p1"], ["Liberty Space", "https://libertyspaceint.com", "p2"], ["MAG Consulting", "https://toomag.kz", "p3"]];
