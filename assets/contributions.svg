@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 714 104" width="714" height="104" role="img" aria-labelledby="cg-title" class="cg" color="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" data-total="2957" data-from="2025-12-28" data-to="2026-12-30">
-<title id="cg-title">GitHub contribution calendar: 2957 contributions from 2025-12-28 to 2026-12-30</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 714 104" width="714" height="104" role="img" aria-labelledby="cg-title" class="cg" color="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" data-total="2957" data-from="2025-12-28" data-to="2026-12-31">
+<title id="cg-title">GitHub contribution calendar: 2957 contributions from 2025-12-28 to 2026-12-31</title>
 <g class="cg-labels" fill="currentColor" fill-opacity="0.55">
 <text class="cg-month" data-month="0" x="28" y="10">Jan</text>
 <text class="cg-month" data-month="1" x="93" y="10">Feb</text>
@@ -153,6 +153,7 @@
 <rect x="691" y="16" width="10" height="10" rx="2" data-date="2026-12-20" data-count="0" data-level="0"><title>No contributions on 2026-12-20</title></rect>
 <rect x="691" y="94" width="10" height="10" rx="2" data-date="2026-12-26" data-count="0" data-level="0"><title>No contributions on 2026-12-26</title></rect>
 <rect x="704" y="16" width="10" height="10" rx="2" data-date="2026-12-27" data-count="0" data-level="0"><title>No contributions on 2026-12-27</title></rect>
+<rect x="704" y="68" width="10" height="10" rx="2" data-date="2026-12-31" data-count="0" data-level="0"><title>No contributions on 2026-12-31</title></rect>
 </g>
 <g fill-opacity="0.3">
 <rect x="28" y="29" width="10" height="10" rx="2" data-date="2025-12-29" data-count="3" data-level="1"><title>3 contributions on 2025-12-29</title></rect>
